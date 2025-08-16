@@ -1,0 +1,381 @@
+--[[
+	
+	Gui2Lua Winning! ~ Ch0nky Code:tm:
+	
+	28 instances
+	
+	-> shared.gv2.require("main").printChangelogs()
+	
+]]--
+
+local tbl =
+{
+	SynxHub_Created_by_G4_and_Speed = Instance.new("ScreenGui"),
+	MainFrame = Instance.new("Frame"),
+	UICorner = Instance.new("UICorner"),
+	UIStroke = Instance.new("UIStroke"),
+	SideBar = Instance.new("Frame"),
+	UICorner_1 = Instance.new("UICorner"),
+	MovementButton = Instance.new("ImageButton"),
+	UICorner_2 = Instance.new("UICorner"),
+	ChatButton = Instance.new("ImageButton"),
+	UICorner_3 = Instance.new("UICorner"),
+	TopBar = Instance.new("Frame"),
+	UICorner_4 = Instance.new("UICorner"),
+	Title = Instance.new("TextLabel"),
+	Title_1 = Instance.new("TextLabel"),
+	ImageLabel = Instance.new("ImageLabel"),
+	ChatFrame = Instance.new("Frame"),
+	TextLabel = Instance.new("TextLabel"),
+	UIStroke_1 = Instance.new("UIStroke"),
+	PlayerFrame = Instance.new("Frame"),
+	TextLabel_1 = Instance.new("TextLabel"),
+	UIStroke_2 = Instance.new("UIStroke"),
+	FlyButton = Instance.new("TextButton"),
+	UICorner_5 = Instance.new("UICorner"),
+	LocalScript = Instance.new("LocalScript"),
+	SettingsFrame = Instance.new("Frame"),
+	TextLabel_2 = Instance.new("TextLabel"),
+	UIStroke_3 = Instance.new("UIStroke"),
+	TabSystem = Instance.new("LocalScript")
+}
+
+tbl.SynxHub_Created_by_G4_and_Speed.Name = "SynxHub - Created by G4 and Speed"
+tbl.SynxHub_Created_by_G4_and_Speed.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+tbl.SynxHub_Created_by_G4_and_Speed.Parent = game:GetService("StarterGui")
+
+tbl.MainFrame.BorderSizePixel = 0
+tbl.MainFrame.BackgroundColor3 = Color3.fromRGB(50, 50, 50)
+tbl.MainFrame.Size = UDim2.new(0, 633, 0, 363)
+tbl.MainFrame.Name = "MainFrame"
+tbl.MainFrame.Position = UDim2.new(0.0561265, 0, 0.479899, 0)
+tbl.MainFrame.BorderColor3 = Color3.fromRGB(0, 0, 0)
+tbl.MainFrame.Parent = tbl.SynxHub_Created_by_G4_and_Speed
+
+tbl.UICorner.CornerRadius = UDim.new(0, 3)
+tbl.UICorner.Parent = tbl.MainFrame
+
+tbl.UIStroke.Color = Color3.fromRGB(180, 180, 180)
+tbl.UIStroke.Thickness = 3.1
+tbl.UIStroke.Parent = tbl.MainFrame
+
+tbl.SideBar.BorderSizePixel = 0
+tbl.SideBar.BackgroundColor3 = Color3.fromRGB(54, 54, 54)
+tbl.SideBar.Size = UDim2.new(0, 95, 0, 363)
+tbl.SideBar.Name = "SideBar"
+tbl.SideBar.Position = UDim2.new(0.0561265, 0, 0.479899, 0)
+tbl.SideBar.BorderColor3 = Color3.fromRGB(0, 0, 0)
+tbl.SideBar.Parent = tbl.SynxHub_Created_by_G4_and_Speed
+
+tbl.UICorner_1.CornerRadius = UDim.new(0, 3)
+tbl.UICorner_1.Parent = tbl.SideBar
+
+tbl.MovementButton.BorderSizePixel = 0
+tbl.MovementButton.BackgroundColor3 = Color3.fromRGB(66, 15, 111)
+tbl.MovementButton.Name = "MovementButton"
+tbl.MovementButton.Image = "rbxassetid://135783590258018"
+tbl.MovementButton.ImageContent = Content.fromUri("rbxassetid://135783590258018")
+tbl.MovementButton.Size = UDim2.new(0, 69, 0, 54)
+tbl.MovementButton.BorderColor3 = Color3.fromRGB(0, 0, 0)
+tbl.MovementButton.BackgroundTransparency = 1
+tbl.MovementButton.Position = UDim2.new(0.136005, 0, 0.195592, 0)
+tbl.MovementButton.Parent = tbl.SideBar
+
+tbl.UICorner_2.Parent = tbl.MovementButton
+
+tbl.ChatButton.BorderSizePixel = 0
+tbl.ChatButton.BackgroundColor3 = Color3.fromRGB(66, 15, 111)
+tbl.ChatButton.Name = "ChatButton"
+tbl.ChatButton.Image = "rbxassetid://134148786860287"
+tbl.ChatButton.ImageContent = Content.fromUri("rbxassetid://134148786860287")
+tbl.ChatButton.Size = UDim2.new(0, 68, 0, 48)
+tbl.ChatButton.BorderColor3 = Color3.fromRGB(0, 0, 0)
+tbl.ChatButton.BackgroundTransparency = 1
+tbl.ChatButton.Position = UDim2.new(0.146531, 0, 0.366391, 0)
+tbl.ChatButton.Parent = tbl.SideBar
+
+tbl.UICorner_3.Parent = tbl.ChatButton
+
+tbl.TopBar.BorderSizePixel = 0
+tbl.TopBar.BackgroundColor3 = Color3.fromRGB(54, 54, 54)
+tbl.TopBar.Size = UDim2.new(0, 632, 0, 57)
+tbl.TopBar.Name = "TopBar"
+tbl.TopBar.Position = UDim2.new(0.0561265, 0, 0.479899, 0)
+tbl.TopBar.BorderColor3 = Color3.fromRGB(0, 0, 0)
+tbl.TopBar.Parent = tbl.SynxHub_Created_by_G4_and_Speed
+
+tbl.UICorner_4.CornerRadius = UDim.new(0, 3)
+tbl.UICorner_4.Parent = tbl.TopBar
+
+tbl.Title.BorderSizePixel = 0
+tbl.Title.BackgroundColor3 = Color3.fromRGB(58, 55, 58)
+tbl.Title.FontFace = Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+tbl.Title.Name = "Title"
+tbl.Title.Position = UDim2.new(0.0629262, 0, 0.0526316, 0)
+tbl.Title.TextSize = 30
+tbl.Title.Size = UDim2.new(0, 200, 0, 50)
+tbl.Title.TextColor3 = Color3.fromRGB(255, 243, 243)
+tbl.Title.BorderColor3 = Color3.fromRGB(0, 0, 0)
+tbl.Title.Text = "SynxHub"
+tbl.Title.BackgroundTransparency = 1
+tbl.Title.Parent = tbl.TopBar
+
+tbl.Title_1.BorderSizePixel = 0
+tbl.Title_1.BackgroundColor3 = Color3.fromRGB(58, 55, 58)
+tbl.Title_1.FontFace = Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+tbl.Title_1.Name = "Title"
+tbl.Title_1.Position = UDim2.new(0.789889, 0, 0, 0)
+tbl.Title_1.TextSize = 30
+tbl.Title_1.Size = UDim2.new(0, 200, 0, 50)
+tbl.Title_1.TextColor3 = Color3.fromRGB(118, 64, 255)
+tbl.Title_1.BorderColor3 = Color3.fromRGB(0, 0, 0)
+tbl.Title_1.Text = "1.0"
+tbl.Title_1.BackgroundTransparency = 1
+tbl.Title_1.Parent = tbl.TopBar
+
+tbl.ImageLabel.BorderSizePixel = 0
+tbl.ImageLabel.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+tbl.ImageLabel.Image = "rbxassetid://122913016097875"
+tbl.ImageLabel.ImageContent = Content.fromUri("rbxassetid://122913016097875")
+tbl.ImageLabel.Size = UDim2.new(0, 64, 0, 57)
+tbl.ImageLabel.BorderColor3 = Color3.fromRGB(0, 0, 0)
+tbl.ImageLabel.BackgroundTransparency = 1
+tbl.ImageLabel.Position = UDim2.new(0.0252765, 0, 0, 0)
+tbl.ImageLabel.Parent = tbl.TopBar
+
+tbl.ChatFrame.BorderSizePixel = 0
+tbl.ChatFrame.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+tbl.ChatFrame.Visible = false
+tbl.ChatFrame.Size = UDim2.new(0, 524, 0, 300)
+tbl.ChatFrame.Name = "ChatFrame"
+tbl.ChatFrame.Position = UDim2.new(0.131225, 0, 0.551508, 0)
+tbl.ChatFrame.BorderColor3 = Color3.fromRGB(0, 0, 0)
+tbl.ChatFrame.BackgroundTransparency = 1
+tbl.ChatFrame.Parent = tbl.SynxHub_Created_by_G4_and_Speed
+
+tbl.TextLabel.TextWrapped = true
+tbl.TextLabel.BorderSizePixel = 0
+tbl.TextLabel.TextScaled = true
+tbl.TextLabel.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+tbl.TextLabel.FontFace = Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+tbl.TextLabel.Position = UDim2.new(0.291985, 0, 0, 0)
+tbl.TextLabel.TextSize = 14
+tbl.TextLabel.Size = UDim2.new(0, 200, 0, 50)
+tbl.TextLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+tbl.TextLabel.BorderColor3 = Color3.fromRGB(0, 0, 0)
+tbl.TextLabel.Text = "- Chat -"
+tbl.TextLabel.BackgroundTransparency = 1
+tbl.TextLabel.Parent = tbl.ChatFrame
+
+tbl.UIStroke_1.Thickness = 4.1
+tbl.UIStroke_1.Parent = tbl.TextLabel
+
+tbl.PlayerFrame.BorderSizePixel = 0
+tbl.PlayerFrame.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+tbl.PlayerFrame.Size = UDim2.new(0, 524, 0, 300)
+tbl.PlayerFrame.Name = "PlayerFrame"
+tbl.PlayerFrame.Position = UDim2.new(0.131225, 0, 0.551508, 0)
+tbl.PlayerFrame.BorderColor3 = Color3.fromRGB(0, 0, 0)
+tbl.PlayerFrame.BackgroundTransparency = 1
+tbl.PlayerFrame.Active = true
+tbl.PlayerFrame.Parent = tbl.SynxHub_Created_by_G4_and_Speed
+
+tbl.TextLabel_1.TextWrapped = true
+tbl.TextLabel_1.BorderSizePixel = 0
+tbl.TextLabel_1.TextScaled = true
+tbl.TextLabel_1.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+tbl.TextLabel_1.FontFace = Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+tbl.TextLabel_1.Position = UDim2.new(0.291985, 0, 0, 0)
+tbl.TextLabel_1.TextSize = 14
+tbl.TextLabel_1.Size = UDim2.new(0, 200, 0, 50)
+tbl.TextLabel_1.Active = true
+tbl.TextLabel_1.TextColor3 = Color3.fromRGB(255, 255, 255)
+tbl.TextLabel_1.BorderColor3 = Color3.fromRGB(0, 0, 0)
+tbl.TextLabel_1.Text = "- Player -"
+tbl.TextLabel_1.BackgroundTransparency = 1
+tbl.TextLabel_1.RichText = true
+tbl.TextLabel_1.Parent = tbl.PlayerFrame
+
+tbl.UIStroke_2.Thickness = 4.1
+tbl.UIStroke_2.Parent = tbl.TextLabel_1
+
+tbl.FlyButton.TextWrapped = true
+tbl.FlyButton.BorderSizePixel = 0
+tbl.FlyButton.TextScaled = true
+tbl.FlyButton.BackgroundColor3 = Color3.fromRGB(158, 158, 158)
+tbl.FlyButton.FontFace = Font.new("rbxasset://fonts/families/Michroma.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+tbl.FlyButton.Name = "FlyButton"
+tbl.FlyButton.TextSize = 14
+tbl.FlyButton.Size = UDim2.new(0, 166, 0, 44)
+tbl.FlyButton.Position = UDim2.new(0.0324427, 0, 0.193333, 0)
+tbl.FlyButton.TextColor3 = Color3.fromRGB(0, 0, 0)
+tbl.FlyButton.BorderColor3 = Color3.fromRGB(0, 0, 0)
+tbl.FlyButton.Text = "Fly: Off"
+tbl.FlyButton.Parent = tbl.PlayerFrame
+
+tbl.UICorner_5.CornerRadius = UDim.new(0, 3)
+tbl.UICorner_5.Parent = tbl.FlyButton
+
+tbl.LocalScript.Parent = tbl.FlyButton
+
+tbl.SettingsFrame.BorderSizePixel = 0
+tbl.SettingsFrame.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+tbl.SettingsFrame.Visible = false
+tbl.SettingsFrame.Size = UDim2.new(0, 524, 0, 300)
+tbl.SettingsFrame.Name = "SettingsFrame"
+tbl.SettingsFrame.Position = UDim2.new(0.131225, 0, 0.551508, 0)
+tbl.SettingsFrame.BorderColor3 = Color3.fromRGB(0, 0, 0)
+tbl.SettingsFrame.BackgroundTransparency = 1
+tbl.SettingsFrame.Parent = tbl.SynxHub_Created_by_G4_and_Speed
+
+tbl.TextLabel_2.TextWrapped = true
+tbl.TextLabel_2.BorderSizePixel = 0
+tbl.TextLabel_2.TextScaled = true
+tbl.TextLabel_2.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+tbl.TextLabel_2.FontFace = Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+tbl.TextLabel_2.Position = UDim2.new(0.291985, 0, 0, 0)
+tbl.TextLabel_2.TextSize = 14
+tbl.TextLabel_2.Size = UDim2.new(0, 200, 0, 50)
+tbl.TextLabel_2.TextColor3 = Color3.fromRGB(255, 255, 255)
+tbl.TextLabel_2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+tbl.TextLabel_2.Text = "- Player -"
+tbl.TextLabel_2.BackgroundTransparency = 1
+tbl.TextLabel_2.Parent = tbl.SettingsFrame
+
+tbl.UIStroke_3.Thickness = 4.1
+tbl.UIStroke_3.Parent = tbl.TextLabel_2
+
+tbl.TabSystem.Name = "TabSystem"
+tbl.TabSystem.Parent = tbl.SynxHub_Created_by_G4_and_Speed
+
+task.spawn(function()
+	local script = tbl.LocalScript
+
+	local Players = game:GetService("Players")
+	local UserInputService = game:GetService("UserInputService")
+	local RunService = game:GetService("RunService")
+	
+	local player = Players.LocalPlayer
+	local button = script.Parent
+	
+	local flying = false
+	local speed = 80
+	local bv, bg, step
+	local up = false
+	local down = false
+	
+	local function getRoot(c)
+		return c:FindFirstChild("HumanoidRootPart") or c:WaitForChild("LowerTorso") or c:WaitForChild("Head")
+	end
+	
+	local function startFly()
+		if flying then return end
+		local character = player.Character or player.CharacterAdded:Wait()
+		local root = getRoot(character)
+		local humanoid = character:WaitForChild("Humanoid")
+		flying = true
+		button.Text = "Fly: ON"
+	
+		bg = Instance.new("BodyGyro")
+		bg.P = 9e4
+		bg.MaxTorque = Vector3.new(9e9, 9e9, 9e9)
+		bg.CFrame = root.CFrame
+		bg.Parent = root
+	
+		bv = Instance.new("BodyVelocity")
+		bv.MaxForce = Vector3.new(9e9, 9e9, 9e9)
+		bv.Velocity = Vector3.zero
+		bv.Parent = root
+	
+		step = RunService.RenderStepped:Connect(function()
+			if not flying or not character.Parent then return end
+			local cam = workspace.CurrentCamera
+			local move = humanoid.MoveDirection
+			local horiz = move.Magnitude > 0 and move.Unit * speed or Vector3.zero
+			local vy = (up and speed or 0) + (down and -speed or 0)
+			bv.Velocity = Vector3.new(horiz.X, vy, horiz.Z)
+			bg.CFrame = cam.CFrame
+		end)
+	end
+	
+	local function stopFly()
+		if not flying then return end
+		flying = false
+		button.Text = "Fly: OFF"
+		up = false
+		down = false
+		if step then step:Disconnect() step = nil end
+		if bg then bg:Destroy() bg = nil end
+		if bv then bv:Destroy() bv = nil end
+	end
+	
+	button.Activated:Connect(function()
+		if flying then
+			stopFly()
+		else
+			startFly()
+		end
+	end)
+	
+	UserInputService.InputBegan:Connect(function(input, gp)
+		if gp then return end
+		if input.KeyCode == Enum.KeyCode.Space then up = true end
+		if input.KeyCode == Enum.KeyCode.LeftShift or input.KeyCode == Enum.KeyCode.RightShift then down = true end
+	end)
+	
+	UserInputService.InputEnded:Connect(function(input, gp)
+		if gp then return end
+		if input.KeyCode == Enum.KeyCode.Space then up = false end
+		if input.KeyCode == Enum.KeyCode.LeftShift or input.KeyCode == Enum.KeyCode.RightShift then down = false end
+	end)
+	
+	player.CharacterAdded:Connect(function()
+		stopFly()
+	end)
+	
+	button.Text = "Fly: OFF"
+	
+end)
+
+task.spawn(function()
+	local script = tbl.TabSystem
+
+	local gui = script.Parent
+	local sidebar = gui:WaitForChild("SideBar")
+	
+	local frames = {
+		ChatFrame     = gui:WaitForChild("ChatFrame"),
+		PlayerFrame   = gui:WaitForChild("PlayerFrame"),
+		SettingsFrame = gui:WaitForChild("SettingsFrame"),
+	}
+	
+	local buttons = {
+		ChatButton     = sidebar:WaitForChild("ChatButton"),
+		MovementButton = sidebar:WaitForChild("MovementButton"),
+	}
+	
+	local routes = {
+		ChatButton     = "ChatFrame",
+		MovementButton = "PlayerFrame",
+	}
+	
+	local function showOnly(target)
+		for name, frame in pairs(frames) do
+			frame.Visible = (name == target)
+		end
+	end
+	
+	for btnName, btn in pairs(buttons) do
+		if btn:IsA("TextButton") or btn:IsA("ImageButton") then
+			btn.Activated:Connect(function()
+				local target = routes[btnName]
+				if target and frames[target] then
+					showOnly(target)
+				end
+			end)
+		end
+	end
+	
+	showOnly("ChatFrame")
+	
+end)
